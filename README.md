@@ -21,10 +21,10 @@ Proyecto desarrollado en Python que implementa un asistente virtual capaz de res
 ```text
 asistente_ia/
 ├── data/
-│   └── condiciones.pdf    # Documento de condiciones generales para el RAG
+│   └── condiciones.pdf    # Documento de condiciones generales de contratación para el RAG
 ├── src/
 │   ├── rag.py             # Carga del PDF, fragmentación y creación de vectores
-│   ├── tools.py           # Herramientas del agente (búsqueda en PDF y consulta de pólizas)
+│   ├── tools.py           # Herramientas del agente (búsqueda en PDF y consulta de contratos)
 │   ├── agent.py           # Configuración del modelo Gemini y el agente LangGraph
 │   └── api.py             # Endpoints de FastAPI
 ├── .env                   # Variables de entorno (API Key de Gemini, no incluida en el repo)
